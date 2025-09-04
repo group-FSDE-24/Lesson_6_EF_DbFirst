@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35825.156 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_6_EF_DbFirst_1", "Lesson_6_EF_DbFirst_1\Lesson_6_EF_DbFirst_1.csproj", "{846A2123-5C5B-4BF5-A3B7-CFF50DC53056}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_6_EF_DbFirst_2", "Lesson_6_EF_DbFirst_2\Lesson_6_EF_DbFirst_2.csproj", "{FC92BCB5-D77A-4CC5-9FCB-73A3888BB020}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{846A2123-5C5B-4BF5-A3B7-CFF50DC53056}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{846A2123-5C5B-4BF5-A3B7-CFF50DC53056}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{846A2123-5C5B-4BF5-A3B7-CFF50DC53056}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC92BCB5-D77A-4CC5-9FCB-73A3888BB020}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC92BCB5-D77A-4CC5-9FCB-73A3888BB020}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC92BCB5-D77A-4CC5-9FCB-73A3888BB020}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC92BCB5-D77A-4CC5-9FCB-73A3888BB020}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
